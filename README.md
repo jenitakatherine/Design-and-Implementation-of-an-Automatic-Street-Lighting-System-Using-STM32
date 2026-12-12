@@ -199,6 +199,7 @@ GND  -----| GND           |
 ---
 
 ## Output
+<img width="946" height="237" alt="image" src="https://github.com/user-attachments/assets/7e3e3078-8af2-49f8-af61-242a780ec140" />
 
 ### Bright Condition
 
